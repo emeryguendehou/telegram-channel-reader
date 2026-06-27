@@ -1,0 +1,28 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Octets compiles Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Outils et caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Fichiers d'environnement de developpement
+.idea/
+.vscode/
+*.log
+
+# Systeme
+.DS_Store
+Thumbs.db
